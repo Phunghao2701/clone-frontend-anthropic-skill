@@ -1,0 +1,14 @@
+{
+  "name": "example-plugin",
+  "version": "0.1.0",
+  "description": "A comprehensive example plugin demonstrating all Claude Code extension options including commands, agents, skills, hooks, and MCP servers",
+  "interface": {
+    "displayName": "Example Plugin",
+    "shortDescription": "A comprehensive example plugin demonstrating all Claude Code extension options including commands, a",
+    "category": "Developer Tools"
+  },
+  "skills": [
+    "./skills",
+    "./codex/skills/commands"
+  ]
+}

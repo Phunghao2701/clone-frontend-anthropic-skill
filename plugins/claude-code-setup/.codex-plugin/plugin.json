@@ -1,0 +1,13 @@
+{
+  "name": "claude-code-setup",
+  "version": "1.0.0",
+  "description": "Analyze codebases and recommend tailored Claude Code automations such as hooks, skills, MCP servers, and subagents.",
+  "interface": {
+    "displayName": "Claude Code Setup",
+    "shortDescription": "Analyze codebases and recommend tailored Claude Code automations such as hooks, skills, MCP servers,",
+    "category": "Developer Tools"
+  },
+  "skills": [
+    "./skills"
+  ]
+}

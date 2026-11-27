@@ -1,6 +1,6 @@
 # Claude Plugins
 
-Anthropic's own plugins for Claude, and the `claude-plugins-official` marketplace for Claude Code.
+Anthropic's own plugins for Claude, and the `claude-plugins-official` marketplace for Claude Code. A separate repo-scoped Codex marketplace packages the first-party workflows Codex can use; see [CODEX_SUPPORT.md](CODEX_SUPPORT.md) for installation steps and compatibility limits.
 
 > **Submitting a plugin?** Submit it at **[claude.ai/directory/manage](https://claude.ai/directory/manage)**. Plugins accepted there are served across Claude products. Pull requests to this repository are not monitored.
 
@@ -24,6 +24,8 @@ Plugins can be installed directly from this marketplace via Claude Code's plugin
 To install, run `/plugin install {plugin-name}@claude-plugins-official`
 
 or browse for the plugin in `/plugin > Discover`
+
+For Codex, open this repository in the ChatGPT desktop app and choose the repository marketplace in the Plugins Directory. See [Codex compatibility](CODEX_SUPPORT.md) for the supported plugin list and instructions.
 
 ## Contributing
 

@@ -1,0 +1,13 @@
+{
+  "name": "commit-commands",
+  "version": "1.0.1",
+  "description": "Streamline your git workflow with simple commands for committing, pushing, and creating pull requests",
+  "interface": {
+    "displayName": "Commit Commands",
+    "shortDescription": "Streamline your git workflow with simple commands for committing, pushing, and creating pull request",
+    "category": "Developer Tools"
+  },
+  "skills": [
+    "./codex/skills/commands"
+  ]
+}

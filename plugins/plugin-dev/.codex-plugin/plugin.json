@@ -1,0 +1,15 @@
+{
+  "name": "plugin-dev",
+  "version": "0.1.2",
+  "description": "Plugin development toolkit with skills for creating agents, commands, hooks, MCP integrations, and comprehensive plugin structure guidance",
+  "interface": {
+    "displayName": "Plugin Dev",
+    "shortDescription": "Plugin development toolkit with skills for creating agents, commands, hooks, MCP integrations, and c",
+    "category": "Developer Tools"
+  },
+  "skills": [
+    "./skills",
+    "./codex/skills/commands",
+    "./codex/skills/agents"
+  ]
+}

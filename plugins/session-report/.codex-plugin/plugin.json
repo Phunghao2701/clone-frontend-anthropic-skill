@@ -1,0 +1,13 @@
+{
+  "name": "session-report",
+  "version": "0.1.0",
+  "description": "Generate an explorable HTML report of Claude Code session usage — tokens, cache efficiency, subagents, skills, and the most expensive prompts — from local ~/.claude/projects transcripts.",
+  "interface": {
+    "displayName": "Session Report",
+    "shortDescription": "Generate an explorable HTML report of Claude Code session usage — tokens, cache efficiency, subagent",
+    "category": "Developer Tools"
+  },
+  "skills": [
+    "./skills"
+  ]
+}

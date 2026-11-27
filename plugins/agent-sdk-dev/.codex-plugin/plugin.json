@@ -1,0 +1,14 @@
+{
+  "name": "agent-sdk-dev",
+  "version": "1.0.1",
+  "description": "Claude Agent SDK Development Plugin",
+  "interface": {
+    "displayName": "Agent Sdk Dev",
+    "shortDescription": "Claude Agent SDK Development Plugin",
+    "category": "Developer Tools"
+  },
+  "skills": [
+    "./codex/skills/commands",
+    "./codex/skills/agents"
+  ]
+}

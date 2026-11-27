@@ -1,0 +1,14 @@
+{
+  "name": "champion-kit",
+  "version": "0.5.0",
+  "description": "Help Claude Code champions run hackathons and office hours, find patterns worth sharing, help teammates climb the steps of AI adoption, and write a maturity report.",
+  "interface": {
+    "displayName": "Champion Kit",
+    "shortDescription": "Help Claude Code champions run hackathons and office hours, find patterns worth sharing, help teamma",
+    "category": "Developer Tools"
+  },
+  "skills": [
+    "./skills",
+    "./codex/skills/agents"
+  ]
+}

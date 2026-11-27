@@ -1,0 +1,14 @@
+{
+  "name": "feature-dev",
+  "version": "1.0.1",
+  "description": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review",
+  "interface": {
+    "displayName": "Feature Dev",
+    "shortDescription": "Comprehensive feature development workflow with specialized agents for codebase exploration, archite",
+    "category": "Developer Tools"
+  },
+  "skills": [
+    "./codex/skills/commands",
+    "./codex/skills/agents"
+  ]
+}

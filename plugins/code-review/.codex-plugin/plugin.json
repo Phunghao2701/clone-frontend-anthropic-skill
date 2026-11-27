@@ -1,0 +1,13 @@
+{
+  "name": "code-review",
+  "version": "1.0.1",
+  "description": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring",
+  "interface": {
+    "displayName": "Code Review",
+    "shortDescription": "Automated code review for pull requests using multiple specialized agents with confidence-based scor",
+    "category": "Developer Tools"
+  },
+  "skills": [
+    "./codex/skills/commands"
+  ]
+}

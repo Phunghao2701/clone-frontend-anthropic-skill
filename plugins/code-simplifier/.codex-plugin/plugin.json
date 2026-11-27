@@ -1,0 +1,13 @@
+{
+  "name": "code-simplifier",
+  "version": "1.0.0",
+  "description": "Agent that simplifies and refines code for clarity, consistency, and maintainability while preserving functionality",
+  "interface": {
+    "displayName": "Code Simplifier",
+    "shortDescription": "Agent that simplifies and refines code for clarity, consistency, and maintainability while preservin",
+    "category": "Developer Tools"
+  },
+  "skills": [
+    "./codex/skills/agents"
+  ]
+}
